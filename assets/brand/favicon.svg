@@ -1,0 +1,9 @@
+<svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g transform="rotate(-6 12 12)">
+    <path d="M12 6 V18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/>
+    <path d="M6 12 H18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/>
+    
+      <path d="M8.5 8.5 L15.5 15.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/>
+      <path d="M15.5 8.5 L8.5 15.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/>
+    
+    <circle cx="12" cy="12" r="1.2" fill="currentColor"/>
+  <path d="M16 6 L19 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter"/></g></svg>

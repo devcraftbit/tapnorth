@@ -1,0 +1,722 @@
+<!doctype html>
+<html data-page="index.html" lang="en">
+  <head>
+    <link rel="stylesheet" href="assets/css/chrome.generated.css" />
+    <script defer="" src="assets/js/chrome.generated.js"></script>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TapNorth Studio - Mobile Game Development</title>
+    <meta
+      name="description"
+      content="TapNorth Studio develops engaging casual and mid-core mobile games. Discover our latest releases, studio history, and development updates."
+    />
+    <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content="TapNorth Studio - Mobile Game Development" />
+    <meta
+      property="og:description"
+      content="TapNorth Studio develops engaging casual and mid-core mobile games. Discover our latest releases, studio history, and development updates."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tapnorthstudio.ca/index.html" />
+    <meta property="og:image" content="assets/img/blog_dev_update.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="assets/css/site.css" />
+    <link rel="stylesheet" href="assets/css/tailwind.css" />
+    <script defer="" src="assets/js/site.js"></script>
+    <meta name="twitter:image" content="assets/img/blog_dev_update.webp" />
+  </head>
+  <body class="bg-slate-950 text-slate-200 font-sans antialiased">
+    <header data-chrome="header" class="site-header">
+      <div class="site-header__container">
+        <a href="index.html" class="site-header__brand"
+          ><svg
+            class="brand-logo"
+            xmlns="http://www.w3.org/2000/svg"
+            width="28"
+            height="28"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <g transform="rotate(-6 12 12)">
+              <path
+                d="M12 6 V18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+              <path
+                d="M6 12 H18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+
+              <path
+                d="M8.5 8.5 L15.5 15.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+              <path
+                d="M15.5 8.5 L8.5 15.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+
+              <circle cx="12" cy="12" r="1.2" fill="currentColor" />
+              <path
+                d="M16 6 L19 9"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+                stroke-linejoin="miter"
+              />
+            </g></svg
+          ><span class="site-header__brand-text">TapNorth Studio</span></a
+        >
+        <nav class="site-header__nav" aria-label="Primary">
+          <a href="index.html" class="site-header__link is-current" aria-current="page">Home</a
+          ><a href="studio.html" class="site-header__link">Studio</a
+          ><a href="releases.html" class="site-header__link">Releases</a
+          ><a href="blog.html" class="site-header__link">Blog</a>
+        </nav>
+        <div class="site-header__actions">
+          <a href="studio.html" class="site-btn site-btn--primary">Get in Touch</a
+          ><button
+            class="site-burger"
+            data-burger=""
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span class="site-burger__line"></span><span class="site-burger__line"></span
+            ><span class="site-burger__line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="site-mobile-nav" data-mobile-nav="" hidden="">
+      <div class="site-mobile-nav__overlay" data-mobile-close=""></div>
+      <nav class="site-mobile-nav__panel" aria-label="Mobile">
+        <div class="site-mobile-nav__header">
+          <span class="site-mobile-nav__brand">TapNorth Studio</span
+          ><button
+            class="site-mobile-nav__close"
+            data-mobile-close=""
+            type="button"
+            aria-label="Close menu"
+          >
+            ×
+          </button>
+        </div>
+        <div class="site-mobile-nav__links">
+          <a href="index.html" class="site-mobile-nav__link is-current" aria-current="page">Home</a
+          ><a href="studio.html" class="site-mobile-nav__link">Studio</a
+          ><a href="releases.html" class="site-mobile-nav__link">Releases</a
+          ><a href="blog.html" class="site-mobile-nav__link">Blog</a>
+        </div>
+        <div class="site-mobile-nav__utility">
+          <a href="mailto:hello@tapnorthstudio.ca" class="site-mobile-nav__util-link"
+            >hello@tapnorthstudio.ca</a
+          ><a href="tel:+14165550202" class="site-mobile-nav__util-link">+1 416 555 0202</a
+          ><a href="studio.html" class="site-btn site-btn--primary site-mobile-nav__cta"
+            >Get in Touch</a
+          >
+        </div>
+      </nav>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="relative pt-24 pb-32 lg:pb-48 bg-slate-950 overflow-visible">
+        <div
+          class="max-w-7xl mx-auto px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center"
+        >
+          <div class="lg:col-span-6 lg:pr-8">
+            <span class="block text-emerald-400 font-bold tracking-widest uppercase text-xs mb-4"
+              >New Release</span
+            >
+            <h1 class="text-5xl lg:text-7xl font-bold text-white leading-tight mb-6">
+              Crafting Games That Stick
+            </h1>
+            <p class="text-lg text-slate-300 mb-10 max-w-lg">
+              We build casual and mid-core mobile games. Simple controls. Deep fun. Play anywhere.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a
+                href="releases.html"
+                class="inline-flex justify-center items-center px-8 py-4 bg-emerald-500 text-slate-950 font-bold rounded-sm shadow-[4px_4px_0_0_#ffffff] hover:translate-y-1 hover:shadow-[2px_2px_0_0_#ffffff] transition-all"
+                >Play Now</a
+              >
+              <a
+                href="studio.html"
+                class="inline-flex justify-center items-center px-8 py-4 border-2 border-slate-700 text-white font-bold rounded-sm hover:border-emerald-500 hover:text-emerald-400 transition-colors"
+                >Our Studio</a
+              >
+            </div>
+          </div>
+          <div class="lg:col-span-6 relative mt-16 lg:mt-0">
+            <div
+              class="relative w-full aspect-square lg:absolute lg:top-1/2 lg:-translate-y-1/2 lg:w-[120%] lg:right-[-10%] z-20"
+            >
+              <img
+                src="assets/img/hero_banner_game.webp"
+                alt="Latest Game Scene"
+                class="w-full h-full object-cover rounded-sm border border-slate-800 shadow-[8px_8px_0_0_#10b981]"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Latest Releases Section -->
+      <section
+        id="latest-releases"
+        class="relative py-24 bg-slate-900 z-10 border-t border-slate-800"
+      >
+        <div class="max-w-7xl mx-auto px-8">
+          <div class="mb-16">
+            <span class="block text-emerald-400 font-bold tracking-widest uppercase text-xs mb-2"
+              >Current Titles</span
+            >
+            <h2 class="text-4xl font-bold text-white">Games You Know</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div
+              class="bg-slate-950 border border-slate-800 rounded-sm overflow-hidden shadow-[4px_4px_0_0_#10b981] flex flex-col"
+            >
+              <div class="h-48 relative border-b border-slate-800">
+                <img
+                  src="assets/img/release_game_1.webp"
+                  alt="Pixel Quest Game"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col">
+                <h3 class="text-xl font-bold text-white mb-2">Pixel Quest</h3>
+                <p class="text-slate-400 mb-6 flex-1">
+                  Jump. Run. Loot. A casual adventure with tight controls.
+                </p>
+                <a
+                  href="releases.html"
+                  class="text-emerald-400 font-bold uppercase text-sm tracking-wide hover:text-white transition-colors"
+                  >View Game →</a
+                >
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div
+              class="bg-slate-950 border border-slate-800 rounded-sm overflow-hidden shadow-[4px_4px_0_0_#10b981] flex flex-col"
+            >
+              <div class="h-48 relative border-b border-slate-800">
+                <img
+                  src="assets/img/release_game_2.webp"
+                  alt="Star Drift Game"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col">
+                <h3 class="text-xl font-bold text-white mb-2">Star Drift</h3>
+                <p class="text-slate-400 mb-6 flex-1">
+                  Dodge asteroids. Upgrade your ship. Survive the deep dark.
+                </p>
+                <a
+                  href="releases.html"
+                  class="text-emerald-400 font-bold uppercase text-sm tracking-wide hover:text-white transition-colors"
+                  >View Game →</a
+                >
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div
+              class="bg-slate-950 border border-slate-800 rounded-sm overflow-hidden shadow-[4px_4px_0_0_#10b981] flex flex-col"
+            >
+              <div class="h-48 relative border-b border-slate-800">
+                <img
+                  src="assets/img/release_game_3.webp"
+                  alt="Match Maker Game"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-6 flex-1 flex flex-col">
+                <h3 class="text-xl font-bold text-white mb-2">Grid Lock</h3>
+                <p class="text-slate-400 mb-6 flex-1">
+                  Slide blocks. Clear rows. A brain puzzle for short breaks.
+                </p>
+                <a
+                  href="releases.html"
+                  class="text-emerald-400 font-bold uppercase text-sm tracking-wide hover:text-white transition-colors"
+                  >View Game →</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About TapNorth Section -->
+      <section id="about" class="py-24 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+          <div class="lg:col-span-5 order-2 lg:order-1">
+            <span class="block text-emerald-400 font-bold tracking-widest uppercase text-xs mb-2"
+              >Studio Origin</span
+            >
+            <h2 class="text-4xl font-bold text-white mb-6">Built For Players</h2>
+            <p class="text-slate-300 mb-4">
+              We are a small team with big ideas. We make games we want to play. No fluff. Just good
+              design.
+            </p>
+            <p class="text-slate-300 mb-8">
+              Our core focus is mobile. We optimize for quick sessions and long-term joy.
+            </p>
+            <a
+              href="studio.html"
+              class="inline-flex items-center text-emerald-400 font-bold hover:text-white transition-colors"
+            >
+              Meet The Team
+              <svg
+                class="w-5 h-5 ml-2"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+          <div class="lg:col-span-7 order-1 lg:order-2">
+            <img
+              src="assets/img/studio_office_team.webp"
+              alt="Studio Team"
+              class="w-full h-auto aspect-video object-cover rounded-sm border border-slate-800 shadow-[8px_8px_0_0_#ffffff]"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Us Section -->
+      <section id="why-us" class="py-24 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-8">
+          <div class="mb-16 max-w-2xl">
+            <span class="block text-emerald-400 font-bold tracking-widest uppercase text-xs mb-2"
+              >Our Approach</span
+            >
+            <h2 class="text-4xl font-bold text-white mb-6">How We Build</h2>
+            <p class="text-slate-400">
+              We keep our process lean. We test early. We listen to player feedback.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Item 1 -->
+            <div
+              class="bg-slate-950 p-6 rounded-sm border border-slate-800 border-l-4 border-l-emerald-500"
+            >
+              <svg
+                class="w-8 h-8 text-white mb-4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+              <h3 class="text-lg font-bold text-white mb-2">Fair Play</h3>
+              <p class="text-sm text-slate-400">
+                No sneaky paywalls. We respect your time and wallet.
+              </p>
+            </div>
+            <!-- Item 2 -->
+            <div
+              class="bg-slate-950 p-6 rounded-sm border border-slate-800 border-l-4 border-l-emerald-500"
+            >
+              <svg
+                class="w-8 h-8 text-white mb-4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+              <h3 class="text-lg font-bold text-white mb-2">Fast Action</h3>
+              <p class="text-sm text-slate-400">
+                Zero load screens. Get right into the game instantly.
+              </p>
+            </div>
+            <!-- Item 3 -->
+            <div
+              class="bg-slate-950 p-6 rounded-sm border border-slate-800 border-l-4 border-l-emerald-500"
+            >
+              <svg
+                class="w-8 h-8 text-white mb-4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path d="M2 12h4l3-9 5 18 3-9h5"></path>
+              </svg>
+              <h3 class="text-lg font-bold text-white mb-2">Smooth FPS</h3>
+              <p class="text-sm text-slate-400">
+                Optimized for old and new phones alike. High frames.
+              </p>
+            </div>
+            <!-- Item 4 -->
+            <div
+              class="bg-slate-950 p-6 rounded-sm border border-slate-800 border-l-4 border-l-emerald-500"
+            >
+              <svg
+                class="w-8 h-8 text-white mb-4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                <line x1="15" y1="9" x2="15.01" y2="9"></line>
+              </svg>
+              <h3 class="text-lg font-bold text-white mb-2">Player First</h3>
+              <p class="text-sm text-slate-400">
+                We update our games based on what you actually want.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Section -->
+      <section id="blog" class="py-24 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-8">
+          <div
+            class="flex flex-col md:flex-row sm:justify-between sm:items-end mb-16 sm:flex-row gap-4 items-start"
+          >
+            <div class="min-w-0">
+              <span class="block text-emerald-400 font-bold tracking-widest uppercase text-xs mb-2"
+                >Dev Updates</span
+              >
+              <h2 class="text-4xl font-bold text-white">From The Studio Floor</h2>
+            </div>
+            <a
+              href="blog.html"
+              class="hidden md:inline-flex items-center text-slate-400 hover:text-emerald-400 font-bold transition-colors w-full sm:w-auto text-center shrink-0"
+            >
+              Read All Notes
+              <svg
+                class="w-4 h-4 ml-2"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Post 1 -->
+            <div
+              class="flex flex-col sm:flex-row bg-slate-900 border border-slate-800 rounded-sm overflow-hidden"
+            >
+              <div class="sm:w-2/5 h-48 sm:h-auto border-r border-slate-800">
+                <img
+                  src="assets/img/blog_update_1.webp"
+                  alt="Dev Update 1"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="sm:w-3/5 p-6 flex flex-col justify-center">
+                <span class="text-xs text-slate-500 mb-2 block">Patch Notes</span>
+                <h3 class="text-xl font-bold text-white mb-3">Pixel Quest: Update 1.2</h3>
+                <p class="text-sm text-slate-400 mb-4">
+                  New levels added. Bug fixes. Faster load times across all devices.
+                </p>
+                <a
+                  href="blog.html"
+                  class="text-emerald-400 text-sm font-bold hover:text-white uppercase tracking-wide"
+                  >Read More</a
+                >
+              </div>
+            </div>
+            <!-- Post 2 -->
+            <div
+              class="flex flex-col sm:flex-row bg-slate-900 border border-slate-800 rounded-sm overflow-hidden"
+            >
+              <div class="sm:w-2/5 h-48 sm:h-auto border-r border-slate-800">
+                <img
+                  src="assets/img/blog_update_2.webp"
+                  alt="Dev Update 2"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="sm:w-3/5 p-6 flex flex-col justify-center">
+                <span class="text-xs text-slate-500 mb-2 block">Studio News</span>
+                <h3 class="text-xl font-bold text-white mb-3">Growing The Team</h3>
+                <p class="text-sm text-slate-400 mb-4">
+                  We are looking for fresh talent. Check out our new open roles.
+                </p>
+                <a
+                  href="blog.html"
+                  class="text-emerald-400 text-sm font-bold hover:text-white uppercase tracking-wide"
+                  >Read More</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="mt-8 md:hidden text-center">
+            <a
+              href="blog.html"
+              class="inline-flex items-center text-slate-400 hover:text-emerald-400 font-bold transition-colors"
+            >
+              Read All Notes
+              <svg
+                class="w-4 h-4 ml-2"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="py-24 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-3xl mx-auto px-8">
+          <div class="text-center mb-16">
+            <span class="block text-emerald-400 font-bold tracking-widest uppercase text-xs mb-2"
+              >Player Support</span
+            >
+            <h2 class="text-4xl font-bold text-white">Common Questions</h2>
+          </div>
+          <div class="space-y-4">
+            <div class="border border-slate-800 bg-slate-950 rounded-sm p-6">
+              <h3 class="text-lg font-bold text-white mb-2">Are your games free to play?</h3>
+              <p class="text-slate-400">
+                Yes. We offer free downloads. Optional items are available. No forced ads.
+              </p>
+            </div>
+            <div class="border border-slate-800 bg-slate-950 rounded-sm p-6">
+              <h3 class="text-lg font-bold text-white mb-2">Where can I download them?</h3>
+              <p class="text-slate-400">
+                Find our games on major mobile app stores. Search for our titles or visit our
+                releases page for direct links.
+              </p>
+            </div>
+            <div class="border border-slate-800 bg-slate-950 rounded-sm p-6">
+              <h3 class="text-lg font-bold text-white mb-2">Do I need internet to play?</h3>
+              <p class="text-slate-400">
+                Most of our casual games have offline modes. You can play them anywhere.
+              </p>
+            </div>
+            <div class="border border-slate-800 bg-slate-950 rounded-sm p-6">
+              <h3 class="text-lg font-bold text-white mb-2">How do I report a bug?</h3>
+              <p class="text-slate-400">
+                Use the contact form below. Tell us the game name and what went wrong. We will fix
+                it fast.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-24 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-16">
+          <!-- Info Side -->
+          <div class="flex flex-col justify-center">
+            <span class="block text-emerald-400 font-bold tracking-widest uppercase text-xs mb-2"
+              >Reach Out</span
+            >
+            <h2 class="text-4xl font-bold text-white mb-6">Talk To Us</h2>
+            <p class="text-slate-300 mb-10 max-w-md">
+              Got a bug to report? Want to join the team? Drop us a line. We read every message.
+            </p>
+
+            <div class="space-y-8">
+              <div class="flex items-start">
+                <svg
+                  class="w-6 h-6 text-emerald-500 mr-4 mt-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  ></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <div>
+                  <span
+                    class="block text-sm text-slate-500 font-bold uppercase tracking-widest mb-1"
+                    >Email</span
+                  >
+                  <a
+                    href="mailto:hello@tapnorthstudio.ca"
+                    class="text-lg text-white hover:text-emerald-400 transition-colors font-semibold"
+                    >hello@tapnorthstudio.ca</a
+                  >
+                </div>
+              </div>
+              <div class="flex items-start">
+                <svg
+                  class="w-6 h-6 text-emerald-500 mr-4 mt-1"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  ></path>
+                </svg>
+                <div>
+                  <span
+                    class="block text-sm text-slate-500 font-bold uppercase tracking-widest mb-1"
+                    >Phone</span
+                  >
+                  <a
+                    href="tel:+14165550202"
+                    class="text-lg text-white hover:text-emerald-400 transition-colors font-semibold"
+                    >+1 416 555 0202</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Side -->
+          <div>
+            <form
+              action="thanks.html"
+              method="POST"
+              class="bg-slate-900 p-8 rounded-sm border border-slate-800 shadow-[8px_8px_0_0_#10b981]"
+            >
+              <div class="space-y-6">
+                <div>
+                  <label
+                    for="name"
+                    class="block text-sm font-bold text-slate-400 mb-2 uppercase tracking-wide"
+                    >Player Name</label
+                  >
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required=""
+                    class="w-full bg-slate-950 border border-slate-700 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-emerald-500 transition-colors"
+                  />
+                </div>
+                <div>
+                  <label
+                    for="email"
+                    class="block text-sm font-bold text-slate-400 mb-2 uppercase tracking-wide"
+                    >Email Address</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required=""
+                    class="w-full bg-slate-950 border border-slate-700 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-emerald-500 transition-colors"
+                  />
+                </div>
+                <div>
+                  <label
+                    for="message"
+                    class="block text-sm font-bold text-slate-400 mb-2 uppercase tracking-wide"
+                    >Your Message</label
+                  >
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required=""
+                    class="w-full bg-slate-950 border border-slate-700 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-emerald-500 transition-colors resize-none"
+                  ></textarea>
+                </div>
+                <div class="form-privacy">
+                  <label class="privacy-label">
+                    <input type="checkbox" name="privacyAccepted" required="" />
+                    <span
+                      >I agree to the
+                      <a href="privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a
+                      >.</span
+                    >
+                  </label>
+                </div>
+                <button
+                  type="submit"
+                  class="w-full bg-emerald-500 text-slate-950 font-bold px-6 py-4 rounded-sm shadow-[4px_4px_0_0_#ffffff] hover:translate-y-1 hover:shadow-[2px_2px_0_0_#ffffff] transition-all uppercase tracking-widest"
+                >
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer data-chrome="footer" class="site-footer">
+      <div class="site-footer__main">
+        <div class="site-footer__closing">
+          <h2 class="site-footer__headline">Play the next big hit.</h2>
+          <p class="site-footer__subhead">Casual and mid-core games built for everyone.</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Footer">
+          <a href="index.html" class="site-footer__link">Home</a
+          ><a href="studio.html" class="site-footer__link">Studio</a
+          ><a href="releases.html" class="site-footer__link">Releases</a
+          ><a href="blog.html" class="site-footer__link">Blog</a>
+        </nav>
+      </div>
+      <div class="site-footer__legal">
+        <div class="site-footer__contact">
+          <a
+            href="https://maps.app.goo.gl/bVtQcnaCdxyJWpbC7"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="site-footer__legal-link"
+            >100 King Street West, Toronto, ON, M5X 1A9, Canada</a
+          ><a href="mailto:hello@tapnorthstudio.ca" class="site-footer__legal-link"
+            >hello@tapnorthstudio.ca</a
+          ><a href="tel:+14165550202" class="site-footer__legal-link">+1 416 555 0202</a>
+        </div>
+        <div class="site-footer__terms">
+          <a href="privacy-policy.html" class="site-footer__legal-link">Privacy Policy</a
+          ><a href="terms-conditions.html" class="site-footer__legal-link">Terms &amp; Conditions</a
+          ><span class="site-footer__copyright">© 2026 TapNorth Studio</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

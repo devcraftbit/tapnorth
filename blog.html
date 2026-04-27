@@ -1,0 +1,558 @@
+<!doctype html>
+<html data-page="blog.html" class="scroll-smooth" lang="en">
+  <head>
+    <link rel="stylesheet" href="assets/css/chrome.generated.css" />
+    <script defer="" src="assets/js/chrome.generated.js"></script>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog - TapNorth Studio</title>
+    <meta
+      name="description"
+      content="Stay updated with the latest news, dev logs, and patch notes from TapNorth Studio."
+    />
+    <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content="Blog - TapNorth Studio" />
+    <meta
+      property="og:description"
+      content="Stay updated with the latest news, dev logs, and patch notes from TapNorth Studio."
+    />
+    <meta property="og:image" content="assets/img/blog_dev_update.webp" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="blog.html" />
+    <link rel="stylesheet" href="assets/css/site.css" />
+    <link rel="stylesheet" href="assets/css/tailwind.css" />
+    <script defer="" src="assets/js/site.js"></script>
+    <meta name="twitter:image" content="assets/img/blog_dev_update.webp" />
+  </head>
+  <body
+    class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-emerald-500 selection:text-slate-950"
+  >
+    <header data-chrome="header" class="site-header">
+      <div class="site-header__container">
+        <a href="index.html" class="site-header__brand"
+          ><svg
+            class="brand-logo"
+            xmlns="http://www.w3.org/2000/svg"
+            width="28"
+            height="28"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <g transform="rotate(-6 12 12)">
+              <path
+                d="M12 6 V18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+              <path
+                d="M6 12 H18"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+
+              <path
+                d="M8.5 8.5 L15.5 15.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+              <path
+                d="M15.5 8.5 L8.5 15.5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+
+              <circle cx="12" cy="12" r="1.2" fill="currentColor" />
+              <path
+                d="M16 6 L19 9"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+                stroke-linejoin="miter"
+              />
+            </g></svg
+          ><span class="site-header__brand-text">TapNorth Studio</span></a
+        >
+        <nav class="site-header__nav" aria-label="Primary">
+          <a href="index.html" class="site-header__link">Home</a
+          ><a href="studio.html" class="site-header__link">Studio</a
+          ><a href="releases.html" class="site-header__link">Releases</a
+          ><a href="blog.html" class="site-header__link is-current" aria-current="page">Blog</a>
+        </nav>
+        <div class="site-header__actions">
+          <a href="studio.html" class="site-btn site-btn--primary">Get in Touch</a
+          ><button
+            class="site-burger"
+            data-burger=""
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span class="site-burger__line"></span><span class="site-burger__line"></span
+            ><span class="site-burger__line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="site-mobile-nav" data-mobile-nav="" hidden="">
+      <div class="site-mobile-nav__overlay" data-mobile-close=""></div>
+      <nav class="site-mobile-nav__panel" aria-label="Mobile">
+        <div class="site-mobile-nav__header">
+          <span class="site-mobile-nav__brand">TapNorth Studio</span
+          ><button
+            class="site-mobile-nav__close"
+            data-mobile-close=""
+            type="button"
+            aria-label="Close menu"
+          >
+            ×
+          </button>
+        </div>
+        <div class="site-mobile-nav__links">
+          <a href="index.html" class="site-mobile-nav__link">Home</a
+          ><a href="studio.html" class="site-mobile-nav__link">Studio</a
+          ><a href="releases.html" class="site-mobile-nav__link">Releases</a
+          ><a href="blog.html" class="site-mobile-nav__link is-current" aria-current="page">Blog</a>
+        </div>
+        <div class="site-mobile-nav__utility">
+          <a href="mailto:hello@tapnorthstudio.ca" class="site-mobile-nav__util-link"
+            >hello@tapnorthstudio.ca</a
+          ><a href="tel:+14165550202" class="site-mobile-nav__util-link">+1 416 555 0202</a
+          ><a href="studio.html" class="site-btn site-btn--primary site-mobile-nav__cta"
+            >Get in Touch</a
+          >
+        </div>
+      </nav>
+    </div>
+
+    <main id="main-content">
+      <!-- Hero Small Section -->
+      <section id="hero" class="relative pt-32 pb-24 px-4 overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12 relative">
+          <div class="w-full md:w-5/12 z-10">
+            <span class="text-emerald-400 font-bold tracking-widest uppercase text-xs mb-4 block"
+              >Studio Journal</span
+            >
+            <h1
+              class="text-5xl md:text-6xl font-extrabold text-white mb-6 leading-tight tracking-tight"
+            >
+              Notes from the Forge
+            </h1>
+            <p class="text-lg text-slate-400 mb-8 max-w-md">
+              Stay updated with the latest news, developer diaries, and patch notes from the
+              TapNorth Studio team.
+            </p>
+          </div>
+          <div class="w-full md:w-7/12 relative mt-8 md:mt-0">
+            <!-- Offset Card Composition -->
+            <div
+              class="relative rounded-sm border border-emerald-500/30 bg-slate-900 p-2 shadow-[8px_8px_0_0_#10b981] -rotate-2 md:translate-x-4 md:translate-y-6 z-10"
+            >
+              <img
+                src="assets/img/hero_blog.webp"
+                alt="Developer working on a game level"
+                class="rounded-sm w-full h-auto object-cover aspect-video"
+                loading="lazy"
+              />
+            </div>
+            <!-- Background Decorative Box -->
+            <div
+              class="absolute inset-0 bg-slate-800 rounded-sm transform rotate-1 translate-x-2 translate-y-2 z-0 opacity-50"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Latest News -->
+      <section id="blog" class="py-20 px-4 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto">
+          <div class="mb-16 flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div>
+              <span class="text-emerald-400 font-bold tracking-widest uppercase text-xs mb-2 block"
+                >Updates</span
+              >
+              <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Latest Studio News</h2>
+              <p class="text-slate-400 max-w-xl">
+                Studio announcements, upcoming game teasers, and milestone celebrations.
+              </p>
+            </div>
+            <div>
+              <span
+                class="inline-block px-6 py-3 bg-slate-800 text-white text-sm font-bold tracking-wide rounded-sm border border-slate-700 cursor-pointer hover:bg-slate-700 transition-colors"
+              >
+                View All Articles
+              </span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <article
+              class="bg-slate-950 border border-slate-800 rounded-sm shadow-[4px_4px_0_0_#0f172a] hover:shadow-[4px_4px_0_0_#10b981] transition-shadow p-5 flex flex-col h-full"
+            >
+              <img
+                src="assets/img/blog_news_1.webp"
+                alt="New casual puzzle game artwork"
+                class="w-full h-48 object-cover rounded-sm mb-6"
+                loading="lazy"
+              />
+              <div class="flex-grow">
+                <div class="flex items-center gap-3 mb-3">
+                  <span
+                    class="text-xs text-emerald-400 font-semibold uppercase tracking-wider block"
+                    >Announcement</span
+                  >
+                  <span class="text-xs text-slate-500 font-medium">Oct 24, 2026</span>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3 leading-snug">
+                  Soft Launching Our Next Puzzle Adventure
+                </h3>
+                <p class="text-sm text-slate-400 mb-8">
+                  We are thrilled to reveal the initial soft launch phase for our brand-new casual
+                  title. Selected regions can download and play it today.
+                </p>
+              </div>
+              <span
+                class="inline-block mt-auto text-center w-full px-4 py-3 bg-slate-900 border border-slate-700 text-white text-sm font-semibold rounded-sm cursor-pointer hover:bg-slate-800 transition-colors"
+              >
+                Read Full Article
+              </span>
+            </article>
+
+            <!-- Card 2 -->
+            <article
+              class="bg-slate-950 border border-slate-800 rounded-sm shadow-[4px_4px_0_0_#0f172a] hover:shadow-[4px_4px_0_0_#10b981] transition-shadow p-5 flex flex-col h-full"
+            >
+              <img
+                src="assets/img/blog_news_2.webp"
+                alt="Studio team meeting"
+                class="w-full h-48 object-cover rounded-sm mb-6"
+                loading="lazy"
+              />
+              <div class="flex-grow">
+                <div class="flex items-center gap-3 mb-3">
+                  <span
+                    class="text-xs text-emerald-400 font-semibold uppercase tracking-wider block"
+                    >Studio Life</span
+                  >
+                  <span class="text-xs text-slate-500 font-medium">Oct 12, 2026</span>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3 leading-snug">
+                  Expanding the TapNorth Family
+                </h3>
+                <p class="text-sm text-slate-400 mb-8">
+                  Our development team is growing! We have welcomed five new talented artists and
+                  engineers this quarter to help build our ambitious new projects.
+                </p>
+              </div>
+              <span
+                class="inline-block mt-auto text-center w-full px-4 py-3 bg-slate-900 border border-slate-700 text-white text-sm font-semibold rounded-sm cursor-pointer hover:bg-slate-800 transition-colors"
+              >
+                Read Full Article
+              </span>
+            </article>
+
+            <!-- Card 3 -->
+            <article
+              class="bg-slate-950 border border-slate-800 rounded-sm shadow-[4px_4px_0_0_#0f172a] hover:shadow-[4px_4px_0_0_#10b981] transition-shadow p-5 flex flex-col h-full"
+            >
+              <img
+                src="assets/img/blog_news_3.webp"
+                alt="Concept art for an RPG"
+                class="w-full h-48 object-cover rounded-sm mb-6"
+                loading="lazy"
+              />
+              <div class="flex-grow">
+                <div class="flex items-center gap-3 mb-3">
+                  <span
+                    class="text-xs text-emerald-400 font-semibold uppercase tracking-wider block"
+                    >Teaser</span
+                  >
+                  <span class="text-xs text-slate-500 font-medium">Sep 30, 2026</span>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3 leading-snug">
+                  First Look: Mid-Core RPG Concept Art
+                </h3>
+                <p class="text-sm text-slate-400 mb-8">
+                  Get a sneak peek at the early visual explorations for our upcoming mid-core title,
+                  featuring unique character classes and dynamic environments.
+                </p>
+              </div>
+              <span
+                class="inline-block mt-auto text-center w-full px-4 py-3 bg-slate-900 border border-slate-700 text-white text-sm font-semibold rounded-sm cursor-pointer hover:bg-slate-800 transition-colors"
+              >
+                Read Full Article
+              </span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dev Updates Section -->
+      <section id="dev-updates" class="py-24 px-4 relative overflow-hidden bg-slate-950">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+          <!-- Text Left (Asymmetrical) -->
+          <div class="w-full lg:w-5/12 order-2 lg:order-1">
+            <span class="text-emerald-400 font-bold tracking-widest uppercase text-xs mb-2 block"
+              >Behind the Scenes</span
+            >
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Developer Updates</h2>
+            <p class="text-slate-400 mb-10 leading-relaxed">
+              Take a peek behind the curtain. Our engineers and artists share insights into building
+              complex mechanics, optimizing performance, and designing engaging core loops for our
+              players.
+            </p>
+
+            <div class="space-y-8">
+              <!-- Item 1 -->
+              <div class="flex gap-5 items-start">
+                <div
+                  class="w-12 h-12 shrink-0 bg-emerald-900/30 border border-emerald-500/50 rounded-sm flex items-center justify-center text-emerald-400 font-bold"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M2 12h4l3-9 5 18 3-9h5"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-white font-bold text-lg mb-2">Optimizing Render Pipelines</h4>
+                  <p class="text-sm text-slate-400">
+                    A deep dive into how our tech team achieved stable frame rates on older mobile
+                    hardware without sacrificing visual quality.
+                  </p>
+                </div>
+              </div>
+              <!-- Item 2 -->
+              <div class="flex gap-5 items-start">
+                <div
+                  class="w-12 h-12 shrink-0 bg-emerald-900/30 border border-emerald-500/50 rounded-sm flex items-center justify-center text-emerald-400 font-bold"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 2v20"></path>
+                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-white font-bold text-lg mb-2">Balancing the Game Economy</h4>
+                  <p class="text-sm text-slate-400">
+                    Learn how our game designers structure in-game currencies to reward player
+                    progression while keeping the shop fair.
+                  </p>
+                </div>
+              </div>
+              <!-- Item 3 -->
+              <div class="flex gap-5 items-start">
+                <div
+                  class="w-12 h-12 shrink-0 bg-emerald-900/30 border border-emerald-500/50 rounded-sm flex items-center justify-center text-emerald-400 font-bold"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                    <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                    <path d="M2 2l7.586 7.586"></path>
+                    <circle cx="11" cy="11" r="2"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="text-white font-bold text-lg mb-2">Creating Dynamic Environments</h4>
+                  <p class="text-sm text-slate-400">
+                    The art pipeline process for creating levels that feel alive, using lightweight
+                    shaders and interactive props.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image Right -->
+          <div class="w-full lg:w-7/12 order-1 lg:order-2">
+            <div class="relative lg:pl-12">
+              <img
+                src="assets/img/blog_dev_update.webp"
+                alt="Developer using game engine on dual monitors"
+                class="w-full h-auto rounded-sm border border-slate-700 shadow-[8px_8px_0_0_#10b981]"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Patch Notes Section -->
+      <section id="patch-notes" class="py-24 px-4 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto">
+          <div class="text-center mb-16">
+            <span class="text-emerald-400 font-bold tracking-widest uppercase text-xs mb-2 block"
+              >Changelogs</span
+            >
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Latest Patch Notes</h2>
+            <p class="text-slate-400">
+              Track the recent adjustments, feature additions, and balance changes across all our
+              live games.
+            </p>
+          </div>
+
+          <div class="space-y-6">
+            <!-- Patch row 1 -->
+            <div
+              class="bg-slate-950 border border-slate-800 rounded-sm p-6 md:p-8 flex flex-col md:flex-row gap-8 items-start shadow-sm hover:border-emerald-500/30 transition-colors"
+            >
+              <div class="md:w-1/4 shrink-0">
+                <span
+                  class="inline-block px-3 py-1 bg-emerald-500/10 text-emerald-400 text-sm font-bold tracking-wider rounded-sm border border-emerald-500/20 mb-3"
+                  >v1.4.2</span
+                >
+                <div class="text-sm text-slate-500 font-medium">October 14, 2026</div>
+                <div class="text-xs text-slate-600 mt-1 uppercase tracking-widest font-bold">
+                  Live
+                </div>
+              </div>
+              <div class="md:w-3/4">
+                <h4 class="text-xl font-bold text-white mb-3">Autumn Festival Hotfix</h4>
+                <p class="text-sm text-slate-400 mb-4">
+                  A small patch to address performance issues discovered during the initial rollout
+                  of the seasonal event.
+                </p>
+                <ul class="text-sm text-slate-300 space-y-2 list-disc pl-5 marker:text-emerald-500">
+                  <li>Fixed a visual bug causing leaf particles to persist across menus.</li>
+                  <li>
+                    Adjusted boss drop rates in the Autumn Raid event to ensure fairer progression.
+                  </li>
+                  <li>Resolved a memory leak crash issue on devices with 2GB RAM.</li>
+                  <li>Minor UI tweaks to the event shop screen.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Patch row 2 -->
+            <div
+              class="bg-slate-950 border border-slate-800 rounded-sm p-6 md:p-8 flex flex-col md:flex-row gap-8 items-start shadow-sm hover:border-emerald-500/30 transition-colors"
+            >
+              <div class="md:w-1/4 shrink-0">
+                <span
+                  class="inline-block px-3 py-1 bg-slate-800 text-slate-300 text-sm font-bold tracking-wider rounded-sm border border-slate-700 mb-3"
+                  >v1.4.0</span
+                >
+                <div class="text-sm text-slate-500 font-medium">September 28, 2026</div>
+                <div class="text-xs text-slate-600 mt-1 uppercase tracking-widest font-bold">
+                  Live
+                </div>
+              </div>
+              <div class="md:w-3/4">
+                <h4 class="text-xl font-bold text-white mb-3">The Autumn Festival Expansion</h4>
+                <p class="text-sm text-slate-400 mb-4">
+                  Our biggest update of the season introduces a new narrative arc and a highly
+                  requested character class.
+                </p>
+                <ul class="text-sm text-slate-300 space-y-2 list-disc pl-5 marker:text-emerald-500">
+                  <li>Added 15 new narrative quests in the Whispering Woods zone.</li>
+                  <li>Introduced a new playable character class: The Ranger.</li>
+                  <li>
+                    Overhauled the main menu UI for easier navigation and quick access to daily
+                    tasks.
+                  </li>
+                  <li>Increased the level cap from 50 to 60.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Patch row 3 -->
+            <div
+              class="bg-slate-950 border border-slate-800 rounded-sm p-6 md:p-8 flex flex-col md:flex-row gap-8 items-start shadow-sm hover:border-emerald-500/30 transition-colors"
+            >
+              <div class="md:w-1/4 shrink-0">
+                <span
+                  class="inline-block px-3 py-1 bg-slate-800 text-slate-300 text-sm font-bold tracking-wider rounded-sm border border-slate-700 mb-3"
+                  >v1.3.5</span
+                >
+                <div class="text-sm text-slate-500 font-medium">August 10, 2026</div>
+                <div class="text-xs text-slate-600 mt-1 uppercase tracking-widest font-bold">
+                  Archived
+                </div>
+              </div>
+              <div class="md:w-3/4">
+                <h4 class="text-xl font-bold text-white mb-3">Quality of Life Update</h4>
+                <p class="text-sm text-slate-400 mb-4">
+                  Focused primarily on community feedback, fixing longstanding bugs and making daily
+                  routines smoother.
+                </p>
+                <ul class="text-sm text-slate-300 space-y-2 list-disc pl-5 marker:text-emerald-500">
+                  <li>Added a "Collect All" button for completed achievements.</li>
+                  <li>Reduced the energy cost for early game dungeons by 20%.</li>
+                  <li>Optimized loading times between major zones.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Form Section -->
+    </main>
+
+    <footer data-chrome="footer" class="site-footer">
+      <div class="site-footer__main">
+        <div class="site-footer__closing">
+          <h2 class="site-footer__headline">Play the next big hit.</h2>
+          <p class="site-footer__subhead">Casual and mid-core games built for everyone.</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Footer">
+          <a href="index.html" class="site-footer__link">Home</a
+          ><a href="studio.html" class="site-footer__link">Studio</a
+          ><a href="releases.html" class="site-footer__link">Releases</a
+          ><a href="blog.html" class="site-footer__link">Blog</a>
+        </nav>
+      </div>
+      <div class="site-footer__legal">
+        <div class="site-footer__contact">
+          <a
+            href="https://maps.app.goo.gl/bVtQcnaCdxyJWpbC7"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="site-footer__legal-link"
+            >100 King Street West, Toronto, ON, M5X 1A9, Canada</a
+          ><a href="mailto:hello@tapnorthstudio.ca" class="site-footer__legal-link"
+            >hello@tapnorthstudio.ca</a
+          ><a href="tel:+14165550202" class="site-footer__legal-link">+1 416 555 0202</a>
+        </div>
+        <div class="site-footer__terms">
+          <a href="privacy-policy.html" class="site-footer__legal-link">Privacy Policy</a
+          ><a href="terms-conditions.html" class="site-footer__legal-link">Terms &amp; Conditions</a
+          ><span class="site-footer__copyright">© 2026 TapNorth Studio</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
